@@ -77,7 +77,6 @@ public class HelloWorld {
 ## Reflection
 
 I learned how Markdown can be used to create structured technical documentation on GitHub.
-````
 
 ## Required Repository Structure
 

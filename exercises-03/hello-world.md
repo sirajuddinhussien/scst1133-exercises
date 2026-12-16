@@ -93,3 +93,41 @@ scst1133-exercises/
     └── images/
         └── profile.png
 ```
+
+## Evidence Required
+
+Your `hello-world.md` must include:
+
+- at least one main heading and two subheadings;
+- bold and italic text;
+- one ordered list and one unordered list;
+- one table;
+- two working links;
+- one local image;
+- one task list;
+- one blockquote;
+- one inline-code example;
+- Python and Java code blocks; and
+- a short reflection.
+
+## Reflection Questions
+
+1. What is Markdown?
+- basically a file that may be used to include many elements like code blocks, informations etc in the same file.
+2. Why is Markdown widely used on GitHub?
+- its simple and easy to use
+3. What is the difference between inline code and a code block?
+- difference in syntax, inline code collapses into a single line while code block preserves multiple lines
+4. Why should images use meaningful alternative text?
+- for accessibility and for fallback in case the image is broken, readers may still understand the context
+5. How can Markdown improve project documentation?
+- its clear, structured and friendly. easy to use because its a plaintext.
+
+## Completion Checklist
+
+- [x] I created `exercise-03/hello-world.md`.
+- [x] I used all required Markdown elements.
+- [x] I uploaded a local image.
+- [x] I checked that the image and links work.
+- [x] I previewed the document before committing.
+- [x] I included a reflection.

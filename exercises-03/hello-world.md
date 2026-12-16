@@ -1,4 +1,3 @@
-````markdown
 ## Student Information
 
 | Item | Details |

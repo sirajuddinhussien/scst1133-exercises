@@ -52,7 +52,7 @@ This is an example of `inline code`.
 
 # Local Image
 
-![Student profile or exercise evidence](profile.png)
+![Student profile or exercise evidence](images/profile.png)
 
 ## Hello World in Python
 
